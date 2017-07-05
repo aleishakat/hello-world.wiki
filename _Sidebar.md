@@ -15,7 +15,11 @@ Security
 
 
 **For Business Partners**
+
 Overview
+
 Value Proposition
+
 Criteria for Private Cloud
+
 Chargeback/Showback
