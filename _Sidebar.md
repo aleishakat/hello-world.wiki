@@ -1,10 +1,16 @@
 **For Architects and Engineers **
 Architecture & Design
+
 ATDD
+
 Automated Testing
+
 CICD Pipeline
+
 Service Catalog
+
 Jungle/Sandbox Access
+
 Security
 
 
