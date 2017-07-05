@@ -1,1 +1,0 @@
-Continuous Availability Core Documentation# 
