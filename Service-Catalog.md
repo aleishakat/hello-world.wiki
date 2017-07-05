@@ -5,6 +5,6 @@ Even more happy content...
 :boom:
 
 <h4>Lists Rule</h4>
-* Lists are cool
-* I love lists
-* Lists are organized
+* Item 1 Lists are cool
+* Item 2 I love lists
+* Item 3 Lists are organized
